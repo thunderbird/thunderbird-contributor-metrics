@@ -107,33 +107,18 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
 <div class="cm-toggle" role="group" aria-label="Measure"><button type="button" data-metric-btn="contributors" aria-pressed="true">Contributors</button><button type="button" data-metric-btn="contributions" aria-pressed="false">Contributions</button></div></div>
 <p class="cm-note">Each chart has its own scale, since the platforms differ in size by orders of magnitude. The highlighted bar is <span data-yr="current">—</span><span data-partial>, <span data-yr="partial-period">—</span></span>.</p>
 <div class="cm-grid">
-<article class="cm-card cm-plat" id="platform-sumo">
-<h3 class="cm-h3">SUMO</h3>
-<p class="cm-note">Contributor: answered at least one support question (askers aren’t counted). Contribution: one answer.</p>
+<article class="cm-card cm-plat" id="platform-github">
+<h3 class="cm-h3">GitHub</h3>
+<p class="cm-note">Contributor: authored a commit in a tracked repo (l10n repos excluded). Contribution: one commit.</p>
 <div class="cm-metric" data-metric="contributors">
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=SUMO&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=SUMO&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="SUMO" data-y="contributors" data-label="Contributors" data-h="150" aria-label="SUMO contributors by year"></div>
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=GitHub&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=GitHub&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="GitHub" data-y="contributors" data-label="Contributors" data-h="150" aria-label="GitHub contributors by year"></div>
 </div>
 <div class="cm-metric" data-metric="contributions" hidden>
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=SUMO&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=SUMO&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="SUMO" data-y="contributions" data-label="Contributions" data-h="150" aria-label="SUMO contributions by year"></div>
-</div>
-</article>
-<article class="cm-card cm-plat" id="platform-pontoon">
-<h3 class="cm-h3">Pontoon</h3>
-<p class="cm-note">Contributor: submitted a change to at least one string. Contribution: one submitted change.</p>
-<div class="cm-metric" data-metric="contributors">
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=Pontoon&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=Pontoon&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<p class="cm-sub"><span class=" dash-skeleton" data-draw="num" data-source="bitergia_platforms" data-field="locales" data-where="platform=Pontoon&amp;year=@current">—</span> locales active in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="Pontoon" data-y="contributors" data-label="Contributors" data-h="150" aria-label="Pontoon contributors by year"></div>
-</div>
-<div class="cm-metric" data-metric="contributions" hidden>
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=Pontoon&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=Pontoon&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="Pontoon" data-y="contributions" data-label="Contributions" data-h="150" aria-label="Pontoon contributions by year"></div>
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=GitHub&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=GitHub&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="GitHub" data-y="contributions" data-label="Contributions" data-h="150" aria-label="GitHub contributions by year"></div>
 </div>
 </article>
 <article class="cm-card cm-plat" id="platform-bugzilla">
@@ -151,18 +136,33 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
 <div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="Bugzilla" data-y="contributions" data-label="Contributions" data-h="150" aria-label="Bugzilla contributions by year"></div>
 </div>
 </article>
-<article class="cm-card cm-plat" id="platform-github">
-<h3 class="cm-h3">GitHub</h3>
-<p class="cm-note">Contributor: authored a commit in a tracked repo (l10n repos excluded). Contribution: one commit.</p>
+<article class="cm-card cm-plat" id="platform-pontoon">
+<h3 class="cm-h3">Pontoon</h3>
+<p class="cm-note">Contributor: submitted a change to at least one string. Contribution: one submitted change.</p>
 <div class="cm-metric" data-metric="contributors">
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=GitHub&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=GitHub&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="GitHub" data-y="contributors" data-label="Contributors" data-h="150" aria-label="GitHub contributors by year"></div>
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=Pontoon&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=Pontoon&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<p class="cm-sub"><span class=" dash-skeleton" data-draw="num" data-source="bitergia_platforms" data-field="locales" data-where="platform=Pontoon&amp;year=@current">—</span> locales active in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="Pontoon" data-y="contributors" data-label="Contributors" data-h="150" aria-label="Pontoon contributors by year"></div>
 </div>
 <div class="cm-metric" data-metric="contributions" hidden>
-<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=GitHub&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
-<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=GitHub&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
-<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="GitHub" data-y="contributions" data-label="Contributions" data-h="150" aria-label="GitHub contributions by year"></div>
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=Pontoon&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=Pontoon&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="Pontoon" data-y="contributions" data-label="Contributions" data-h="150" aria-label="Pontoon contributions by year"></div>
+</div>
+</article>
+<article class="cm-card cm-plat" id="platform-sumo">
+<h3 class="cm-h3">SUMO</h3>
+<p class="cm-note">Contributor: answered at least one support question (askers aren’t counted). Contribution: one answer.</p>
+<div class="cm-metric" data-metric="contributors">
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributors" data-where="platform=SUMO&amp;year=@current">—</span> <span class="cm-fig-label">contributors in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=SUMO&amp;metric=contributors" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="SUMO" data-y="contributors" data-label="Contributors" data-h="150" aria-label="SUMO contributors by year"></div>
+</div>
+<div class="cm-metric" data-metric="contributions" hidden>
+<p class="cm-fig"><span class="cm-big dash-skeleton" data-draw="num" data-source="platform_all" data-field="contributions" data-where="platform=SUMO&amp;year=@current">—</span> <span class="cm-fig-label">contributions in <span data-yr="current">—</span><span data-partial> (through <span data-yr="partial-end">—</span>)</span></span></p>
+<p class="cm-sub"><span class="cm-delta dash-skeleton" data-draw="num" data-source="platform_change" data-field="change" data-where="platform=SUMO&amp;metric=contributions" data-fmt="delta">—</span> vs <span data-yr="base">—</span><span data-partial> (full year)</span></p>
+<div class="cm-chart dash-skeleton" data-draw="bars" data-highlight="current" data-source="platform_all" data-platform="SUMO" data-y="contributions" data-label="Contributions" data-h="150" aria-label="SUMO contributions by year"></div>
 </div>
 </article>
 <article class="cm-card cm-plat" id="platform-topicbox">
