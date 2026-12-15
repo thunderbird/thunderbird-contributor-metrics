@@ -89,6 +89,6 @@ Anything committed here is published on GitHub Pages. Copy only the numbers into
 
 ## Editing the page itself
 
-- Keep numbers out of `index.html`. Text that names a year uses `<span data-yr="latest|prev|partial|partial-period">`, which the page fills in from the data.
+- Keep numbers out of `index.html`. Text that names a year uses `<span data-yr="latest|prev|partial|partial-period|current|base">`, which the page fills in from the data.
 - Elements marked `data-partial` hide themselves when no year is in progress.
-- Numbers are drawn by `data-draw="num"` elements. Each one reads its value from `data-source` (a dataset or calculation), `data-field` and `data-where`. In `data-where`, `@latest`, `@prev` and `@partial` stand for those years.
+- Numbers are drawn by `data-draw="num"` elements. Each one reads its value from `data-source` (a dataset or calculation), `data-field` and `data-where`. In `data-where`, `@latest`, `@prev`, `@partial`, `@current` and `@base` stand for those years. `current` is the newest year (the one in progress, if any) and `base` is the year before it. The first two headline tiles compare `current` with `base`, and the platform charts highlight `current` (`data-highlight="current"`).
